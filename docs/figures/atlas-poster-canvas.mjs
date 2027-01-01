@@ -334,7 +334,7 @@ stroke('M337 1175 L337 1217 M687 1175 L687 1217', 'rgba(217,244,246,0.85)', 0.8)
 text('Build with us.', [270, 1268, 758, 1332], { bold: true });
 text('Scientific review, contributions and research support welcome.', [149, 1353, 877, 1374]);
 text('Explore', [80, 1427, 158, 1449], { color: '#d6eef3' });
-text('qtj.me/atlas', [181, 1424, 338, 1451], { color: '#ffd175' });
+text('tianjian.ai/atlas', [177, 1425, 365, 1451], { color: '#ffd175' });
 stroke('M394 1416 L394 1458', 'rgba(217,244,246,0.85)', 0.8);
 text('Contribute', [450, 1427, 567, 1444], { color: '#d6eef3' });
 text('github.com/EvoLandEco/ATLAS', [587, 1427, 948, 1451], { color: '#ffd175' });

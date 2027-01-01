@@ -22,7 +22,7 @@ Text, verbatim (these are the only words to render; line breaks can be balanced)
 "Research datasets"
 "Build with us."
 "Scientific review, contributions and research support welcome."
-"Explore  qtj.me/atlas"
+"Explore  tianjian.ai/atlas"
 "Contribute  github.com/EvoLandEco/ATLAS"
 
 Constraints: Render all copy exactly. Clearly subordinate the full name to the ATLAS wordmark. Footer addresses must be large enough to read, not microscopic. Use only the provided project brand and URLs. No fabricated endorsements, partner logos, metrics, statistics, badges or QR code. No robot, brain, face, hand, circuit board, DNA helix, pathogen illustration, cluttered dashboard, cyberpunk city or excessive neon. No extra copy. No ornamental pseudo-text. No watermark. No gradients in text, no distorted letters. The atmosphere is refined, purposeful, advanced, scientific and inviting.
