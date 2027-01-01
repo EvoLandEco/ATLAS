@@ -5,7 +5,7 @@ import {DatabaseSync} from 'node:sqlite';
 import {generateKeyPair, SignJWT, exportJWK} from 'jose';
 import worker, {route, canonical, sha256, makeDecision, identityFromClaims, boundedBody, authenticate} from '../src/worker.mjs';
 
-const origin='https://qtj.me', base='/atlas/review/';
+const origin='https://tianjian.ai', base='/atlas/review/';
 class D1 {
   constructor(){this.db=new DatabaseSync(':memory:');this.db.exec(readFileSync(new URL('../migrations/0001_inbox.sql',import.meta.url),'utf8'));}
   withSession(){return this;}
@@ -26,7 +26,7 @@ test('only ATLAS can frame the inbox and embedding does not bypass sign-in', asy
   assert.equal(response.status,401);
   assert.equal(response.headers.get('Cache-Control'),'private, no-store');
   assert.equal(response.headers.get('X-Frame-Options'),null);
-  assert.match(response.headers.get('Content-Security-Policy'),/frame-ancestors https:\/\/qtj\.me;/);
+  assert.match(response.headers.get('Content-Security-Policy'),/frame-ancestors https:\/\/tianjian\.ai;/);
   assert.doesNotMatch(response.headers.get('Content-Security-Policy'),/another\.example/);
 });
 async function seed(e){

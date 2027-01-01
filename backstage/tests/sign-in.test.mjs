@@ -11,7 +11,7 @@ test('sign-in returns only a completion signal to ATLAS', () => {
     opener: {postMessage: (...args) => messages.push(args)},
     close: () => { closed = true; },
   }});
-  assert.equal(JSON.stringify(messages), JSON.stringify([[{type: 'atlas-review-signed-in'}, 'https://qtj.me']]));
+  assert.equal(JSON.stringify(messages), JSON.stringify([[{type: 'atlas-review-signed-in'}, 'https://tianjian.ai']]));
   assert.equal(closed, true);
   closed = false;
   runInNewContext(script, {window: {opener: null, close: () => { closed = true; }}});

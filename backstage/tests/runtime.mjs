@@ -4,7 +4,7 @@ import {generateKeyPair, exportJWK, SignJWT} from 'jose';
 import {readFileSync} from 'node:fs';
 import {spawnSync} from 'node:child_process';
 
-export async function createRuntime(origin='https://qtj.me') {
+export async function createRuntime(origin='https://tianjian.ai') {
   const pair=await generateKeyPair('RS256'), jwk=await exportJWK(pair.publicKey);jwk.kid='local-test-key';
   const issuer='https://atlas-test.cloudflareaccess.com';
   const compiled=await build({entryPoints:[new URL('../src/worker.mjs',import.meta.url).pathname],bundle:true,write:false,format:'esm',platform:'browser',target:'es2022'});

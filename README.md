@@ -4,7 +4,7 @@
 
 One Health outbreak intelligence across sources, places, and time.
 
-![Release](https://img.shields.io/badge/release-v0.1.0--alpha.59-orange)
+![Release](https://img.shields.io/badge/release-v0.1.0--alpha.60-orange)
 ![Stage](https://img.shields.io/badge/stage-research_preview-orange)
 [![Tests](https://github.com/EvoLandEco/ATLAS/actions/workflows/ci.yml/badge.svg)](https://github.com/EvoLandEco/ATLAS/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -13,7 +13,7 @@ ATLAS helps researchers follow outbreak and surveillance reporting across human,
 
 Readers can trace findings to the original reports, explore how a situation develops over time, and examine connections between places and hosts. Outbreak identities, epidemiological relationships and publication decisions require human review.
 
-[Explore ATLAS](https://qtj.me/atlas/)
+[Explore ATLAS](https://tianjian.ai/atlas/)
 
 ## Capabilities
 

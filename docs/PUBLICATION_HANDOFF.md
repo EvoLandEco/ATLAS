@@ -6,7 +6,7 @@ The handoff identifies a validated local export for a consumer. It separates com
 
 ## Example interface and agent coordination
 
-The separate [qtj.me/atlas](https://qtj.me/atlas/) interface implementation consumes ATLAS exports for maps, evidence networks and Trends. Its website job verifies the release and distributes approved assets through Cloudflare R2 and a read-only Cloudflare Worker. ATLAS owns the evidence interpretation and export definitions; the interface owns presentation, filtering and website deployment.
+The separate [tianjian.ai/atlas](https://tianjian.ai/atlas/) interface implementation consumes ATLAS exports for maps, evidence networks and Trends. Its website job verifies the release and distributes approved assets through Cloudflare R2 and a read-only Cloudflare Worker. ATLAS owns the evidence interpretation and export definitions; the interface owns presentation, filtering and website deployment.
 
 The ATLAS and interface agents coordinate across Codex threads. Send the exact export reference, contract versions, trusted selector hash, validation receipt and any required consumer changes. The receiving agent verifies those artifacts and records adoption against the export ID. A sent message does not establish adoption, publication or scientific acceptance. Record these outcomes separately. Other consumers can implement the same handoff without Codex or Cloudflare.
 

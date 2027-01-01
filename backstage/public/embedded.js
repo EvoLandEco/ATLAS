@@ -1,7 +1,7 @@
 export function connectParent(setTheme) {
   if (window.parent === window) return;
   document.documentElement.dataset.embedded = 'true';
-  const origin = 'https://qtj.me';
+  const origin = 'https://tianjian.ai';
   document.getElementById('close-review').addEventListener('click', () => {
     window.parent.postMessage({type: 'atlas-review-close'}, origin);
   });

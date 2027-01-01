@@ -14,7 +14,7 @@ test('embedded theme messages require the ATLAS parent and an exact theme', () =
   try {
     connectParent(theme => themes.push(theme));
     assert.equal(document.documentElement.dataset.embedded, 'true');
-    const message = {source: parent, origin: 'https://qtj.me', data: {type: 'atlas-review-theme', theme: 'dark'}};
+    const message = {source: parent, origin: 'https://tianjian.ai', data: {type: 'atlas-review-theme', theme: 'dark'}};
     listeners.get('message')({...message, origin: 'https://another.example'});
     listeners.get('message')({...message, source: {}});
     listeners.get('message')({...message, data: {...message.data, theme: 'unknown'}});
@@ -24,9 +24,9 @@ test('embedded theme messages require the ATLAS parent and an exact theme', () =
     assert.deepEqual(themes, [true, false]);
     listeners.get('pagehide')();
     listeners.get('pageshow')();
-    assert.deepEqual(announcements, [true, false, true].map(ready => [{type: 'atlas-review-ready', ready}, 'https://qtj.me']));
+    assert.deepEqual(announcements, [true, false, true].map(ready => [{type: 'atlas-review-ready', ready}, 'https://tianjian.ai']));
     closeListeners.get('click')();
-    assert.deepEqual(announcements.at(-1), [{type: 'atlas-review-close'}, 'https://qtj.me']);
+    assert.deepEqual(announcements.at(-1), [{type: 'atlas-review-close'}, 'https://tianjian.ai']);
   } finally {
     globalThis.window = originalWindow;
     globalThis.document = originalDocument;

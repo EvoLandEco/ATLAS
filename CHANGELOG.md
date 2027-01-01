@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.0a60
+
+- Backstage 1.1.1 works inside the ATLAS website at its new address, `https://tianjian.ai`. Its content policy permits framing only by that site, and theme, sign-in, readiness and Close messages require the same origin. Links to ATLAS use the new address.
+
 ## 0.1.0a59
 
 - Backstage 1.1.0 presents review issues, evidence and decision history in bounded panes with ATLAS scroll cues, fixed controls and consistent edge spacing. Source cards separate quotations from reference metadata. Scroll cues support keyboard focus, reduced motion and changing content.
